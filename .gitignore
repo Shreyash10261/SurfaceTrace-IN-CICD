@@ -48,3 +48,5 @@ htmlcov/
 
 # Temporary Word documents
 *.docx
+!Surface-Trace-In.docx
+!Copyright/EIP-UPESC.1013_NOC by Author.docx
